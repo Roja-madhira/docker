@@ -1,2 +1,2 @@
 FROM almalinux
-RUN "dnf install nginx -y"
+RUN dnf install nginx -y
