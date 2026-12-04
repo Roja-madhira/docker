@@ -1,4 +1,4 @@
 FROM almalinux
-LABEL name = "docker" \
-      course = "devops" \
+LABEL course ="docker" \
+      course2 = "devops" \
       duration = "10HRS"
